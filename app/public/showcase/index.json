@@ -4,37 +4,37 @@
   "slug": "torvalds-linux-tree-master-kernel",
   "title": "torvalds/linux",
   "description": "Linux kernel source tree",
-  "stars": 257710,
+  "stars": 257695,
   "score": 57,
   "grade": "F",
   "stack": [
    "C"
   ],
   "counts": {
-   "files": 762,
-   "sourceFiles": 675,
+   "files": 763,
+   "sourceFiles": 676,
    "testFiles": 2,
    "manifests": 0,
    "dependencies": 0,
-   "filesAnalyzed": 669,
-   "loc": 566028,
+   "filesAnalyzed": 676,
+   "loc": 568257,
    "endpoints": 0,
    "pages": 0,
    "modules": 22,
    "vulnerabilities": 0,
    "services": 0,
    "datastores": 0,
-   "importEdges": 558
+   "importEdges": 562
   },
   "language": "C",
-  "analyzedAt": "2026-12-23T10:06:06.064Z"
+  "analyzedAt": "2026-12-24T10:29:53.622Z"
  },
  {
   "target": "facebook/react",
   "slug": "facebook-react",
   "title": "react/react",
   "description": "The library for web and native user interfaces.",
-  "stars": 251603,
+  "stars": 251514,
   "score": 50,
   "grade": "F",
   "stack": [
@@ -52,7 +52,7 @@
    "manifests": 76,
    "dependencies": 272,
    "filesAnalyzed": 1500,
-   "loc": 400137,
+   "loc": 400107,
    "endpoints": 0,
    "pages": 0,
    "modules": 157,
@@ -62,14 +62,14 @@
    "importEdges": 4831
   },
   "language": "JavaScript",
-  "analyzedAt": "2026-12-23T10:00:26.794Z"
+  "analyzedAt": "2026-12-24T10:24:34.567Z"
  },
  {
   "target": "n8n-io/n8n",
   "slug": "n8n-io-n8n",
   "title": "n8n-io/n8n",
   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-  "stars": 215028,
+  "stars": 215325,
   "score": 77,
   "grade": "C",
   "stack": [
@@ -83,30 +83,30 @@
    "React 18"
   ],
   "counts": {
-   "files": 40239,
-   "sourceFiles": 16813,
-   "testFiles": 16512,
+   "files": 40319,
+   "sourceFiles": 16847,
+   "testFiles": 16553,
    "manifests": 127,
-   "dependencies": 658,
+   "dependencies": 659,
    "filesAnalyzed": 1498,
-   "loc": 123784,
-   "endpoints": 15,
+   "loc": 124049,
+   "endpoints": 16,
    "pages": 0,
    "modules": 117,
    "vulnerabilities": 132,
    "services": 13,
    "datastores": 10,
-   "importEdges": 2704
+   "importEdges": 2705
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:17:02.216Z"
+  "analyzedAt": "2026-12-24T10:37:19.444Z"
  },
  {
   "target": "microsoft/vscode/tree/main/src/vs/workbench",
   "slug": "microsoft-vscode-tree-main-src-vs-workbench",
   "title": "microsoft/vscode",
   "description": "Visual Studio Code",
-  "stars": 194684,
+  "stars": 194588,
   "score": 52,
   "grade": "F",
   "stack": [
@@ -115,13 +115,13 @@
    "Anthropic"
   ],
   "counts": {
-   "files": 7141,
-   "sourceFiles": 4290,
-   "testFiles": 2205,
+   "files": 7146,
+   "sourceFiles": 4291,
+   "testFiles": 2209,
    "manifests": 1,
    "dependencies": 154,
    "filesAnalyzed": 1500,
-   "loc": 518365,
+   "loc": 518515,
    "endpoints": 0,
    "pages": 0,
    "modules": 1,
@@ -131,14 +131,14 @@
    "importEdges": 5197
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:05:30.588Z"
+  "analyzedAt": "2026-12-24T10:29:21.577Z"
  },
  {
   "target": "vercel/next.js",
   "slug": "vercel-next-js",
   "title": "vercel/next.js",
   "description": "The React Framework",
-  "stars": 144149,
+  "stars": 144006,
   "score": 53,
   "grade": "F",
   "stack": [
@@ -152,30 +152,30 @@
    "Tailwind CSS 4"
   ],
   "counts": {
-   "files": 37746,
-   "sourceFiles": 6713,
-   "testFiles": 23261,
-   "manifests": 336,
-   "dependencies": 597,
+   "files": 37798,
+   "sourceFiles": 6717,
+   "testFiles": 23313,
+   "manifests": 328,
+   "dependencies": 589,
    "filesAnalyzed": 1489,
-   "loc": 310301,
+   "loc": 312938,
    "endpoints": 6,
    "pages": 76,
    "modules": 126,
-   "vulnerabilities": 126,
+   "vulnerabilities": 125,
    "services": 13,
    "datastores": 2,
-   "importEdges": 1517
+   "importEdges": 1519
   },
   "language": "JavaScript",
-  "analyzedAt": "2026-12-23T09:59:47.511Z"
+  "analyzedAt": "2026-12-24T10:23:59.254Z"
  },
  {
   "target": "excalidraw/excalidraw",
   "slug": "excalidraw-excalidraw",
   "title": "excalidraw/excalidraw",
   "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-  "stars": 137913,
+  "stars": 137991,
   "score": 58,
   "grade": "F",
   "stack": [
@@ -201,14 +201,14 @@
    "importEdges": 3262
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:04:04.706Z"
+  "analyzedAt": "2026-12-24T10:27:54.908Z"
  },
  {
   "target": "shadcn-ui/ui",
   "slug": "shadcn-ui-ui",
   "title": "shadcn-ui/ui",
   "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-  "stars": 131384,
+  "stars": 131474,
   "score": 71,
   "grade": "C",
   "stack": [
@@ -232,20 +232,20 @@
    "endpoints": 8,
    "pages": 19,
    "modules": 51,
-   "vulnerabilities": 7,
+   "vulnerabilities": 6,
    "services": 5,
    "datastores": 0,
    "importEdges": 3912
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:08:05.272Z"
+  "analyzedAt": "2026-12-24T10:30:39.137Z"
  },
  {
   "target": "immich-app/immich",
   "slug": "immich-app-immich",
   "title": "immich-app/immich",
   "description": "High performance self-hosted photo and video management solution.",
-  "stars": 123675,
+  "stars": 123798,
   "score": 59,
   "grade": "F",
   "stack": [
@@ -259,13 +259,13 @@
    "NestJS 12"
   ],
   "counts": {
-   "files": 3813,
+   "files": 3814,
    "sourceFiles": 1903,
    "testFiles": 699,
    "manifests": 28,
    "dependencies": 381,
-   "filesAnalyzed": 1303,
-   "loc": 153800,
+   "filesAnalyzed": 1304,
+   "loc": 153840,
    "endpoints": 335,
    "pages": 61,
    "modules": 40,
@@ -275,14 +275,14 @@
    "importEdges": 2904
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:15:19.757Z"
+  "analyzedAt": "2026-12-24T10:35:44.862Z"
  },
  {
   "target": "supabase/supabase/tree/master/apps/studio",
   "slug": "supabase-supabase-tree-master-apps-studio",
   "title": "supabase/supabase",
   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-  "stars": 116335,
+  "stars": 116282,
   "score": 57,
   "grade": "F",
   "stack": [
@@ -296,13 +296,13 @@
    "Sentry"
   ],
   "counts": {
-   "files": 5815,
+   "files": 5817,
    "sourceFiles": 4227,
-   "testFiles": 1136,
+   "testFiles": 1138,
    "manifests": 2,
    "dependencies": 174,
    "filesAnalyzed": 1500,
-   "loc": 134945,
+   "loc": 134995,
    "endpoints": 0,
    "pages": 0,
    "modules": 10,
@@ -312,14 +312,14 @@
    "importEdges": 4834
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:05:01.402Z"
+  "analyzedAt": "2026-12-24T10:28:50.520Z"
  },
  {
   "target": "fastapi/fastapi",
   "slug": "fastapi-fastapi",
   "title": "fastapi/fastapi",
   "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-  "stars": 105668,
+  "stars": 105587,
   "score": 76,
   "grade": "C",
   "stack": [
@@ -348,14 +348,14 @@
    "importEdges": 327
   },
   "language": "Python",
-  "analyzedAt": "2026-12-23T10:03:03.288Z"
+  "analyzedAt": "2026-12-24T10:26:57.359Z"
  },
  {
   "target": "django/django",
   "slug": "django-django",
   "title": "django/django",
   "description": "The Web framework for perfectionists with deadlines.",
-  "stars": 90316,
+  "stars": 90219,
   "score": 76,
   "grade": "C",
   "stack": [
@@ -381,27 +381,27 @@
    "importEdges": 1653
   },
   "language": "Python",
-  "analyzedAt": "2026-12-23T10:03:19.422Z"
+  "analyzedAt": "2026-12-24T10:27:11.968Z"
  },
  {
   "target": "gin-gonic/gin",
   "slug": "gin-gonic-gin",
   "title": "gin-gonic/gin",
   "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
-  "stars": 89819,
+  "stars": 89836,
   "score": 96,
   "grade": "A",
   "stack": [
    "Go"
   ],
   "counts": {
-   "files": 130,
+   "files": 134,
    "sourceFiles": 58,
-   "testFiles": 47,
+   "testFiles": 51,
    "manifests": 1,
    "dependencies": 32,
    "filesAnalyzed": 58,
-   "loc": 8260,
+   "loc": 8308,
    "endpoints": 3,
    "pages": 0,
    "modules": 7,
@@ -411,14 +411,14 @@
    "importEdges": 102
   },
   "language": "Go",
-  "analyzedAt": "2026-12-23T10:03:45.994Z"
+  "analyzedAt": "2026-12-24T10:27:38.776Z"
  },
  {
   "target": "laravel/laravel",
   "slug": "laravel-laravel",
   "title": "laravel/laravel",
   "description": "Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.",
-  "stars": 85593,
+  "stars": 85616,
   "score": 66,
   "grade": "D",
   "stack": [
@@ -443,14 +443,14 @@
    "importEdges": 5
   },
   "language": "Blade",
-  "analyzedAt": "2026-12-23T10:26:12.296Z"
+  "analyzedAt": "2026-12-24T10:46:02.322Z"
  },
  {
   "target": "hoppscotch/hoppscotch",
   "slug": "hoppscotch-hoppscotch",
   "title": "hoppscotch/hoppscotch",
   "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-  "stars": 81197,
+  "stars": 81209,
   "score": 45,
   "grade": "F",
   "stack": [
@@ -474,20 +474,20 @@
    "endpoints": 60,
    "pages": 0,
    "modules": 107,
-   "vulnerabilities": 104,
+   "vulnerabilities": 105,
    "services": 3,
    "datastores": 1,
    "importEdges": 4635
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:26:28.945Z"
+  "analyzedAt": "2026-12-24T10:46:16.253Z"
  },
  {
   "target": "nestjs/nest",
   "slug": "nestjs-nest",
   "title": "nestjs/nest",
   "description": "A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀",
-  "stars": 77356,
+  "stars": 77403,
   "score": 83,
   "grade": "B",
   "stack": [
@@ -501,30 +501,67 @@
    "WebSockets (ws) 8"
   ],
   "counts": {
-   "files": 2846,
-   "sourceFiles": 1578,
-   "testFiles": 789,
+   "files": 2848,
+   "sourceFiles": 1579,
+   "testFiles": 790,
    "manifests": 11,
    "dependencies": 107,
    "filesAnalyzed": 1500,
-   "loc": 98772,
-   "endpoints": 555,
+   "loc": 98827,
+   "endpoints": 558,
    "pages": 0,
    "modules": 152,
    "vulnerabilities": 0,
    "services": 0,
    "datastores": 8,
-   "importEdges": 4008
+   "importEdges": 4009
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:02:00.382Z"
+  "analyzedAt": "2026-12-24T10:25:53.582Z"
+ },
+ {
+  "target": "strapi/strapi",
+  "slug": "strapi-strapi",
+  "title": "strapi/strapi",
+  "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
+  "stars": 73648,
+  "score": 88,
+  "grade": "B",
+  "stack": [
+   "TypeScript",
+   "React 19",
+   "Redux Toolkit 1",
+   "styled-components 6",
+   "Radix UI 1",
+   "Koa 2",
+   "WebSockets (ws) 8",
+   "Knex 3"
+  ],
+  "counts": {
+   "files": 7940,
+   "sourceFiles": 3731,
+   "testFiles": 2614,
+   "manifests": 52,
+   "dependencies": 349,
+   "filesAnalyzed": 1500,
+   "loc": 157431,
+   "endpoints": 5,
+   "pages": 0,
+   "modules": 45,
+   "vulnerabilities": 4,
+   "services": 8,
+   "datastores": 3,
+   "importEdges": 3073
+  },
+  "language": "TypeScript",
+  "analyzedAt": "2026-12-24T10:32:03.430Z"
  },
  {
   "target": "pallets/flask",
   "slug": "pallets-flask",
   "title": "pallets/flask",
   "description": "The Python micro framework for building web applications.",
-  "stars": 73718,
+  "stars": 73636,
   "score": 81,
   "grade": "B",
   "stack": [
@@ -548,51 +585,14 @@
    "importEdges": 75
   },
   "language": "Python",
-  "analyzedAt": "2026-12-23T10:03:39.657Z"
- },
- {
-  "target": "strapi/strapi",
-  "slug": "strapi-strapi",
-  "title": "strapi/strapi",
-  "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
-  "stars": 73647,
-  "score": 87,
-  "grade": "B",
-  "stack": [
-   "TypeScript",
-   "React 19",
-   "Redux Toolkit 1",
-   "styled-components 6",
-   "Radix UI 1",
-   "Koa 2",
-   "WebSockets (ws) 8",
-   "Knex 3"
-  ],
-  "counts": {
-   "files": 7941,
-   "sourceFiles": 3731,
-   "testFiles": 2614,
-   "manifests": 52,
-   "dependencies": 349,
-   "filesAnalyzed": 1500,
-   "loc": 157431,
-   "endpoints": 5,
-   "pages": 0,
-   "modules": 45,
-   "vulnerabilities": 5,
-   "services": 8,
-   "datastores": 3,
-   "importEdges": 3073
-  },
-  "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:09:52.001Z"
+  "analyzedAt": "2026-12-24T10:27:32.801Z"
  },
  {
   "target": "expressjs/express",
   "slug": "expressjs-express",
   "title": "expressjs/express",
   "description": "Fast, unopinionated, minimalist web framework for node.",
-  "stars": 69822,
+  "stars": 69817,
   "score": 88,
   "grade": "B",
   "stack": [
@@ -616,15 +616,15 @@
    "importEdges": 22
   },
   "language": "JavaScript",
-  "analyzedAt": "2026-12-23T10:01:33.428Z"
+  "analyzedAt": "2026-12-24T10:25:28.851Z"
  },
  {
   "target": "twentyhq/twenty",
   "slug": "twentyhq-twenty",
   "title": "twentyhq/twenty",
   "description": "The open alternative to Salesforce, designed for AI.",
-  "stars": 62616,
-  "score": 79,
+  "stars": 62663,
+  "score": 78,
   "grade": "C",
   "stack": [
    "TypeScript",
@@ -637,30 +637,30 @@
    "Preact 11"
   ],
   "counts": {
-   "files": 38844,
-   "sourceFiles": 26806,
-   "testFiles": 6395,
-   "manifests": 41,
-   "dependencies": 459,
+   "files": 38917,
+   "sourceFiles": 26830,
+   "testFiles": 6430,
+   "manifests": 42,
+   "dependencies": 458,
    "filesAnalyzed": 1500,
-   "loc": 115039,
+   "loc": 112285,
    "endpoints": 61,
    "pages": 0,
    "modules": 60,
    "vulnerabilities": 16,
    "services": 11,
    "datastores": 5,
-   "importEdges": 1036
+   "importEdges": 1336
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:29:13.111Z"
+  "analyzedAt": "2026-12-24T10:47:47.424Z"
  },
  {
   "target": "appwrite/appwrite",
   "slug": "appwrite-appwrite",
   "title": "appwrite/appwrite",
   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-  "stars": 59175,
+  "stars": 59327,
   "score": 68,
   "grade": "D",
   "stack": [
@@ -674,30 +674,30 @@
    "Tailwind CSS 4"
   ],
   "counts": {
-   "files": 22736,
-   "sourceFiles": 10473,
-   "testFiles": 3437,
+   "files": 22811,
+   "sourceFiles": 10482,
+   "testFiles": 3459,
    "manifests": 136,
-   "dependencies": 406,
+   "dependencies": 407,
    "filesAnalyzed": 1500,
-   "loc": 153693,
+   "loc": 152271,
    "endpoints": 31,
    "pages": 0,
-   "modules": 76,
+   "modules": 74,
    "vulnerabilities": 73,
    "services": 4,
    "datastores": 6,
-   "importEdges": 1205
+   "importEdges": 1217
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:13:24.965Z"
+  "analyzedAt": "2026-12-24T10:33:01.280Z"
  },
  {
   "target": "TryGhost/Ghost",
   "slug": "tryghost-ghost",
   "title": "TryGhost/Ghost",
   "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
-  "stars": 56082,
+  "stars": 56090,
   "score": 97,
   "grade": "A",
   "stack": [
@@ -711,7 +711,7 @@
    "Preact"
   ],
   "counts": {
-   "files": 10202,
+   "files": 10205,
    "sourceFiles": 4436,
    "testFiles": 3529,
    "manifests": 62,
@@ -727,44 +727,44 @@
    "importEdges": 2716
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:24:15.120Z"
+  "analyzedAt": "2026-12-24T10:44:15.932Z"
  },
  {
   "target": "vuejs/core",
   "slug": "vuejs-core",
   "title": "vuejs/core",
   "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
-  "stars": 55372,
+  "stars": 55400,
   "score": 83,
   "grade": "B",
   "stack": [
    "TypeScript"
   ],
   "counts": {
-   "files": 705,
-   "sourceFiles": 328,
-   "testFiles": 249,
+   "files": 710,
+   "sourceFiles": 329,
+   "testFiles": 253,
    "manifests": 21,
-   "dependencies": 68,
-   "filesAnalyzed": 328,
-   "loc": 69169,
+   "dependencies": 69,
+   "filesAnalyzed": 329,
+   "loc": 70700,
    "endpoints": 0,
    "pages": 0,
    "modules": 51,
    "vulnerabilities": 1,
    "services": 0,
    "datastores": 0,
-   "importEdges": 1285
+   "importEdges": 1291
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:01:07.506Z"
+  "analyzedAt": "2026-12-24T10:25:04.104Z"
  },
  {
   "target": "calcom/cal.com",
   "slug": "calcom-cal-com",
   "title": "calcom/cal.diy",
   "description": "Scheduling infrastructure for absolutely everyone.",
-  "stars": 51053,
+  "stars": 51070,
   "score": 56,
   "grade": "F",
   "stack": [
@@ -788,20 +788,20 @@
    "endpoints": 261,
    "pages": 83,
    "modules": 147,
-   "vulnerabilities": 128,
+   "vulnerabilities": 129,
    "services": 8,
    "datastores": 4,
    "importEdges": 3452
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:04:22.629Z"
+  "analyzedAt": "2026-12-24T10:28:12.645Z"
  },
  {
   "target": "mastodon/mastodon",
   "slug": "mastodon-mastodon",
   "title": "mastodon/mastodon",
   "description": "Your self-hosted, globally interconnected microblogging community",
-  "stars": 50813,
+  "stars": 50848,
   "score": 69,
   "grade": "D",
   "stack": [
@@ -831,14 +831,14 @@
    "importEdges": 309
   },
   "language": "Ruby",
-  "analyzedAt": "2026-12-23T10:20:32.621Z"
+  "analyzedAt": "2026-12-24T10:40:48.693Z"
  },
  {
   "target": "discourse/discourse",
   "slug": "discourse-discourse",
   "title": "discourse/discourse",
   "description": "A platform for community discussion. Free, open, simple.",
-  "stars": 48219,
+  "stars": 48218,
   "score": 68,
   "grade": "D",
   "stack": [
@@ -852,13 +852,13 @@
    "Stripe"
   ],
   "counts": {
-   "files": 29226,
-   "sourceFiles": 7795,
-   "testFiles": 7828,
+   "files": 29439,
+   "sourceFiles": 7811,
+   "testFiles": 7929,
    "manifests": 62,
    "dependencies": 365,
    "filesAnalyzed": 1500,
-   "loc": 72301,
+   "loc": 72365,
    "endpoints": 0,
    "pages": 0,
    "modules": 2,
@@ -868,15 +868,15 @@
    "importEdges": 0
   },
   "language": "Ruby",
-  "analyzedAt": "2026-12-23T10:22:22.145Z"
+  "analyzedAt": "2026-12-24T10:42:33.284Z"
  },
  {
   "target": "fastapi/full-stack-fastapi-template",
   "slug": "fastapi-full-stack-fastapi-template",
   "title": "fastapi/full-stack-fastapi-template",
   "description": "Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Compose.",
-  "stars": 46530,
-  "score": 83,
+  "stars": 46534,
+  "score": 82,
   "grade": "B",
   "stack": [
    "TypeScript",
@@ -899,20 +899,20 @@
    "endpoints": 23,
    "pages": 0,
    "modules": 12,
-   "vulnerabilities": 1,
+   "vulnerabilities": 2,
    "services": 1,
    "datastores": 1,
    "importEdges": 290
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:02:54.287Z"
+  "analyzedAt": "2026-12-24T10:26:49.440Z"
  },
  {
   "target": "payloadcms/payload",
   "slug": "payloadcms-payload",
   "title": "payloadcms/payload",
   "description": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.",
-  "stars": 46370,
+  "stars": 46376,
   "score": 60,
   "grade": "D",
   "stack": [
@@ -942,14 +942,14 @@
    "importEdges": 3820
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:09:04.326Z"
+  "analyzedAt": "2026-12-24T10:31:25.551Z"
  },
  {
   "target": "outline/outline",
   "slug": "outline-outline",
   "title": "outline/outline",
   "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
-  "stars": 41662,
+  "stars": 41674,
   "score": 78,
   "grade": "C",
   "stack": [
@@ -963,60 +963,60 @@
    "S3"
   ],
   "counts": {
-   "files": 2874,
-   "sourceFiles": 2025,
-   "testFiles": 482,
+   "files": 2877,
+   "sourceFiles": 2027,
+   "testFiles": 483,
    "manifests": 1,
    "dependencies": 259,
    "filesAnalyzed": 1500,
-   "loc": 202865,
+   "loc": 202890,
    "endpoints": 22,
    "pages": 0,
    "modules": 80,
    "vulnerabilities": 3,
    "services": 7,
    "datastores": 4,
-   "importEdges": 7185
+   "importEdges": 7183
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:18:56.940Z"
+  "analyzedAt": "2026-12-24T10:39:09.051Z"
  },
  {
   "target": "gofiber/fiber",
   "slug": "gofiber-fiber",
   "title": "gofiber/fiber",
   "description": "⚡️ Express inspired web framework written in Go",
-  "stars": 41176,
+  "stars": 41185,
   "score": 91,
   "grade": "A",
   "stack": [
    "Go"
   ],
   "counts": {
-   "files": 688,
-   "sourceFiles": 278,
-   "testFiles": 254,
+   "files": 690,
+   "sourceFiles": 279,
+   "testFiles": 255,
    "manifests": 1,
    "dependencies": 20,
-   "filesAnalyzed": 278,
-   "loc": 91256,
+   "filesAnalyzed": 279,
+   "loc": 92138,
    "endpoints": 10,
    "pages": 0,
    "modules": 93,
    "vulnerabilities": 0,
    "services": 0,
    "datastores": 0,
-   "importEdges": 1917
+   "importEdges": 1939
   },
   "language": "Go",
-  "analyzedAt": "2026-12-23T10:03:52.865Z"
+  "analyzedAt": "2026-12-24T10:27:45.566Z"
  },
  {
   "target": "trpc/trpc",
   "slug": "trpc-trpc",
   "title": "trpc/trpc",
   "description": "🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. ",
-  "stars": 41071,
+  "stars": 41083,
   "score": 89,
   "grade": "B",
   "stack": [
@@ -1046,14 +1046,14 @@
    "importEdges": 1839
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:07:30.753Z"
+  "analyzedAt": "2026-12-24T10:30:20.822Z"
  },
  {
   "target": "directus/directus",
   "slug": "directus-directus",
   "title": "directus/directus",
   "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
-  "stars": 39290,
+  "stars": 39394,
   "score": 88,
   "grade": "B",
   "stack": [
@@ -1083,14 +1083,14 @@
    "importEdges": 5352
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:11:38.003Z"
+  "analyzedAt": "2026-12-24T10:32:34.819Z"
  },
  {
   "target": "medusajs/medusa",
   "slug": "medusajs-medusa",
   "title": "medusajs/medusa",
   "description": "The world's most flexible commerce platform for agents and developers",
-  "stars": 37849,
+  "stars": 37873,
   "score": 80,
   "grade": "B",
   "stack": [
@@ -1104,30 +1104,30 @@
    "GraphQL 17"
   ],
   "counts": {
-   "files": 25997,
-   "sourceFiles": 9992,
-   "testFiles": 1898,
+   "files": 26186,
+   "sourceFiles": 10059,
+   "testFiles": 1912,
    "manifests": 125,
-   "dependencies": 354,
+   "dependencies": 353,
    "filesAnalyzed": 1499,
-   "loc": 78781,
+   "loc": 76416,
    "endpoints": 34,
    "pages": 1010,
    "modules": 48,
-   "vulnerabilities": 20,
+   "vulnerabilities": 21,
    "services": 10,
    "datastores": 5,
-   "importEdges": 380
+   "importEdges": 379
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:34:58.456Z"
+  "analyzedAt": "2026-12-24T10:53:07.615Z"
  },
  {
   "target": "fastify/fastify",
   "slug": "fastify-fastify",
   "title": "fastify/fastify",
   "description": "Fast and low overhead web framework, for Node.js",
-  "stars": 37559,
+  "stars": 37560,
   "score": 81,
   "grade": "B",
   "stack": [
@@ -1141,24 +1141,24 @@
    "manifests": 1,
    "dependencies": 50,
    "filesAnalyzed": 71,
-   "loc": 14629,
+   "loc": 14666,
    "endpoints": 23,
    "pages": 0,
    "modules": 8,
    "vulnerabilities": 67,
    "services": 0,
    "datastores": 0,
-   "importEdges": 219
+   "importEdges": 220
   },
   "language": "JavaScript",
-  "analyzedAt": "2026-12-23T10:01:40.404Z"
+  "analyzedAt": "2026-12-24T10:25:34.882Z"
  },
  {
   "target": "honojs/hono",
   "slug": "honojs-hono",
   "title": "honojs/hono",
   "description": "Web framework built on Web Standards",
-  "stars": 33585,
+  "stars": 33610,
   "score": 82,
   "grade": "B",
   "stack": [
@@ -1182,14 +1182,14 @@
    "importEdges": 590
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:01:48.854Z"
+  "analyzedAt": "2026-12-24T10:25:43.229Z"
  },
  {
   "target": "remix-run/remix",
   "slug": "remix-run-remix",
   "title": "remix-run/remix",
   "description": "The fully-stacked web framework",
-  "stars": 33532,
+  "stars": 33539,
   "score": 79,
   "grade": "C",
   "stack": [
@@ -1216,14 +1216,14 @@
    "importEdges": 2840
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:02:28.725Z"
+  "analyzedAt": "2026-12-24T10:26:23.060Z"
  },
  {
   "target": "t3-oss/create-t3-app",
   "slug": "t3-oss-create-t3-app",
   "title": "t3-oss/create-t3-app",
   "description": "The best way to start a full-stack, typesafe Next.js app ",
-  "stars": 29272,
+  "stars": 29270,
   "score": 42,
   "grade": "F",
   "stack": [
@@ -1253,14 +1253,14 @@
    "importEdges": 238
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:08:51.672Z"
+  "analyzedAt": "2026-12-24T10:31:11.044Z"
  },
  {
   "target": "tokio-rs/axum",
   "slug": "tokio-rs-axum",
   "title": "tokio-rs/axum",
   "description": "HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity",
-  "stars": 28321,
+  "stars": 28326,
   "score": 78,
   "grade": "C",
   "stack": [
@@ -1286,14 +1286,14 @@
    "importEdges": 177
   },
   "language": "Rust",
-  "analyzedAt": "2026-12-23T10:07:13.467Z"
+  "analyzedAt": "2026-12-24T10:30:12.553Z"
  },
  {
   "target": "sveltejs/kit",
   "slug": "sveltejs-kit",
   "title": "sveltejs/kit",
   "description": "web development, streamlined",
-  "stars": 20961,
+  "stars": 20959,
   "score": 92,
   "grade": "A",
   "stack": [
@@ -1303,30 +1303,30 @@
    "OpenTelemetry"
   ],
   "counts": {
-   "files": 3314,
+   "files": 3319,
    "sourceFiles": 341,
-   "testFiles": 2445,
+   "testFiles": 2448,
    "manifests": 13,
    "dependencies": 49,
    "filesAnalyzed": 340,
-   "loc": 56602,
+   "loc": 56643,
    "endpoints": 0,
    "pages": 0,
    "modules": 35,
    "vulnerabilities": 2,
    "services": 1,
    "datastores": 0,
-   "importEdges": 773
+   "importEdges": 776
   },
   "language": "JavaScript",
-  "analyzedAt": "2026-12-23T10:01:19.682Z"
+  "analyzedAt": "2026-12-24T10:25:16.262Z"
  },
  {
   "target": "documenso/documenso",
   "slug": "documenso-documenso",
   "title": "documenso/documenso",
   "description": "The Open Source DocuSign Alternative.",
-  "stars": 16177,
+  "stars": 16175,
   "score": 46,
   "grade": "F",
   "stack": [
@@ -1356,15 +1356,15 @@
    "importEdges": 5710
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:27:29.280Z"
+  "analyzedAt": "2026-12-24T10:46:56.556Z"
  },
  {
   "target": "formbricks/formbricks",
   "slug": "formbricks-formbricks",
   "title": "formbricks/formbricks",
   "description": "The Open Source Qualtrics Alternative",
-  "stars": 13438,
-  "score": 91,
+  "stars": 13437,
+  "score": 96,
   "grade": "A",
   "stack": [
    "TypeScript",
@@ -1377,30 +1377,30 @@
    "Preact"
   ],
   "counts": {
-   "files": 12576,
-   "sourceFiles": 5699,
-   "testFiles": 4146,
+   "files": 12632,
+   "sourceFiles": 5715,
+   "testFiles": 4183,
    "manifests": 28,
-   "dependencies": 251,
+   "dependencies": 252,
    "filesAnalyzed": 1500,
-   "loc": 145718,
+   "loc": 145924,
    "endpoints": 548,
    "pages": 98,
    "modules": 48,
-   "vulnerabilities": 2,
+   "vulnerabilities": 0,
    "services": 8,
    "datastores": 4,
-   "importEdges": 3868
+   "importEdges": 3869
   },
   "language": "TypeScript",
-  "analyzedAt": "2026-12-23T10:31:14.242Z"
+  "analyzedAt": "2026-12-24T10:49:38.941Z"
  },
  {
   "target": "frappe/frappe",
   "slug": "frappe-frappe",
   "title": "frappe/frappe",
   "description": "Low code web framework for real world applications, in Python and Javascript",
-  "stars": 11290,
+  "stars": 11295,
   "score": 55,
   "grade": "F",
   "stack": [
@@ -1414,30 +1414,30 @@
    "Tailwind CSS 3"
   ],
   "counts": {
-   "files": 6414,
-   "sourceFiles": 3466,
-   "testFiles": 1080,
+   "files": 6430,
+   "sourceFiles": 3474,
+   "testFiles": 1087,
    "manifests": 12,
    "dependencies": 231,
    "filesAnalyzed": 1045,
-   "loc": 157771,
+   "loc": 157882,
    "endpoints": 53,
    "pages": 0,
    "modules": 41,
    "vulnerabilities": 152,
    "services": 1,
    "datastores": 3,
-   "importEdges": 2731
+   "importEdges": 2732
   },
   "language": "Python",
-  "analyzedAt": "2026-12-23T10:33:04.774Z"
+  "analyzedAt": "2026-12-24T10:51:28.018Z"
  },
  {
   "target": "spring-projects/spring-petclinic",
   "slug": "spring-projects-spring-petclinic",
   "title": "spring-projects/spring-petclinic",
   "description": "A sample Spring-based application",
-  "stars": 9806,
+  "stars": 9805,
   "score": 95,
   "grade": "A",
   "stack": [
@@ -1465,6 +1465,6 @@
    "importEdges": 10
   },
   "language": "Java",
-  "analyzedAt": "2026-12-23T10:26:22.272Z"
+  "analyzedAt": "2026-12-24T10:46:09.442Z"
  }
 ]
